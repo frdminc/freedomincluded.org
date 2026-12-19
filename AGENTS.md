@@ -16,4 +16,3 @@ Static website for [freedomincluded.org](https://freedomincluded.org). Its main 
 ## Planned
 
 - A GnuPG-signed statement on the site so visitors can check the owner's identity.
-- Contact email once mail for the domain is set up.
