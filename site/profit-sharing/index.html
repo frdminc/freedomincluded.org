@@ -44,6 +44,14 @@
       <p>Freedom Included is building <a href="https://fiefd.com/">fiefd</a> and related Free Software. If the work becomes sustainably profitable, we propose allocating a fixed slice of <em>distributable</em> profit to people whose verified contributions made that outcome more likely—using a public, reproducible formula so anyone can recompute scores from git history and published ledgers.</p>
       <p>Freedom Included is transitioning from a longstanding DBA to a U.S. limited liability company planned for January&nbsp;2027, with a possible future public-benefit path. Until formation and counsel review complete, treat this document as design intent only.</p>
 
+      <h2 id="quick-examples">Quick examples (no math)</h2>
+      <p>These scenarios are <strong>illustrative only</strong>—not binding quotes or payout promises. They show how the draft policy is meant to work in practice before the formal formulas later on this page.</p>
+      <ol>
+        <li><strong>Early risk is rewarded more.</strong> Two contributors each land the same amount of meaningful core work—one merged critical pieces years before fiefd became profitable, the other after revenue was already steady. The earlier contributor should end up with a much larger slice of the <strong>20%</strong> profit pool for equivalent work, because the draft policy boosts scores for merges made while success was still uncertain. The later contributor still earns credit; their share is just smaller for the same kind of contribution once the project is already paying its way.</li>
+        <li><strong>Structure beats vanity formatting.</strong> Two people implement the same feature: one uses many short lines, blank lines, and thin helper wrappers; the other writes tighter code. Scoring looks at meaningful code structure and real substance—not a raw line count—so both should land in roughly the same neighborhood unless one change is mostly boilerplate or noise.</li>
+        <li><strong>Below-floor balances roll forward.</strong> Suppose a small contributor’s share in one profitable year is only <strong>$60</strong>—under the usual <strong>$100</strong> standard payout floor (or <strong>$25</strong> for eligible students or contributors below the poverty line). That credit is not forfeited: it carries forward until the running balance clears the floor and can be paid in a later batch. The founder’s own merged work is counted under the same rules as everyone else when splitting the <strong>20%</strong> pool—no separate “owner surplus” track for contributor awards.</li>
+      </ol>
+
       <h2 id="pool">Profit pool and founder inclusion</h2>
       <ul>
         <li><strong>Pool size:</strong> <strong>20%</strong> of <em>Distributable Net Profit</em> for each period funds the contributor profit-sharing pool.</li>
@@ -246,10 +254,10 @@
         <li><strong>Zero-PII verification:</strong> honor-system self-attestation (checkbox at claim time) plus optional GitHub Education or <code>.edu</code> email check for students. Freedom Included does <strong>not</strong> collect or store tax returns, pay stubs, or financial-aid documents—the lower floor changes <em>payout timing</em>, not total payout fraction.</li>
       </ul>
 
-      <h2 id="program-rules">Program rules, opt-out, and unclaimed pool allocations</h2>
+      <h2 id="program-rules">Program rules, opt-out, and unclaimed awards</h2>
       <ul>
         <li><strong>Opt-out</strong> anytime (employer conflict or personal preference) and <strong>charity redirect</strong> (back to the contributor pool or a named Free Software nonprofit).</li>
-        <li><strong>Claim window:</strong> e.g. 180&nbsp;days with reminders; unclaimed discretionary awards roll back to the contributor pool or a Free Software nonprofit—never quietly to Freedom Included as owner surplus.</li>
+        <li><strong>Claim window:</strong> e.g. 180&nbsp;days with reminders; handling of unclaimed discretionary awards is still TBD.</li>
         <li><strong>Review window:</strong> 14–30&nbsp;days after each ledger snapshot; good-faith maintainer decisions are final for that snapshot.</li>
       </ul>
 
