@@ -136,3 +136,78 @@ blockquote p { margin: 0; }
   .fiefd-card { transition: none; }
   .fiefd-card:hover { transform: none; }
 }
+
+/* Long-form docs (e.g. profit-sharing) */
+.doc-page { padding: 2rem 0 3rem; }
+.doc-page h1 { font: 700 clamp(1.75rem, 4vw, 2.35rem)/1.15 var(--mono); margin: 0 0 .75rem; }
+.doc-status { font-family: var(--mono); font-size: .95rem; color: var(--accent); margin: 0 0 1.25rem; font-weight: 700; }
+.doc-page h2 { font: 700 1.45rem/1.25 var(--mono); margin: 2.25rem 0 1rem; padding-top: .5rem; border-top: 1px solid var(--line); }
+.doc-page h2:first-of-type { border-top: 0; margin-top: 1rem; padding-top: 0; }
+.doc-page h3 { font-size: 1.1rem; margin: 1.5rem 0 .65rem; }
+.doc-page p, .doc-page li { max-width: 42rem; }
+.doc-page ul, .doc-page ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+.doc-page li { margin-bottom: .35rem; }
+
+.callout {
+  margin: 0 0 1.75rem;
+  padding: 1.1rem 1.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  max-width: 42rem;
+}
+.callout-strong {
+  border-color: var(--accent);
+  border-width: 2px;
+}
+.callout p:last-child { margin-bottom: 0; }
+
+.formula {
+  display: block;
+  overflow-x: auto;
+  margin: 1rem 0 1.25rem;
+  padding: .85rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  max-width: 100%;
+}
+.formula math { font-size: 1.05rem; }
+
+.doc-table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; max-width: 100%; }
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .95rem;
+  min-width: 280px;
+}
+.doc-table caption {
+  text-align: left;
+  font-size: .9rem;
+  color: var(--muted);
+  margin-bottom: .5rem;
+  caption-side: top;
+}
+.doc-table th, .doc-table td {
+  border: 1px solid var(--line);
+  padding: .55rem .7rem;
+  text-align: left;
+  vertical-align: top;
+}
+.doc-table th { background: var(--surface); font-family: var(--mono); font-weight: 600; }
+.doc-table td.num { font-family: var(--mono); text-align: right; }
+.doc-table tbody tr:nth-child(even) { background: rgb(0 0 0 / .03); }
+@media (prefers-color-scheme: dark) {
+  .doc-table tbody tr:nth-child(even) { background: rgb(255 255 255 / .04); }
+}
+
+.example-box {
+  margin: 1.25rem 0;
+  padding: 1rem 1.15rem;
+  border-radius: 10px;
+  border: 1px dashed var(--line);
+  max-width: 42rem;
+}
+.example-box h3 { margin-top: 0; }
+
+.nav-home { color: var(--text); }
