@@ -13,7 +13,7 @@ SPDX-License-Identifier = "GPL-3.0-or-later"
 
 # Trivial configuration with no creative content.
 [[annotations]]
-path = [".gitignore", ".github/CODEOWNERS", "site/CNAME", "site/robots.txt"]
+path = [".gitignore", ".github/CODEOWNERS", "site/CNAME", "site/robots.txt", "site/.well-known/matrix/server", "site/.well-known/matrix/client"]
 SPDX-FileCopyrightText = "2026 Freedom Included / Daniel Joseph Barnhart Clark"
 SPDX-License-Identifier = "CC0-1.0"
 
