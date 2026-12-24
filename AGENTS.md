@@ -12,6 +12,7 @@ Static website for [freedomincluded.org](https://freedomincluded.org). Its main 
 4. VMs: never say "no VMs". If it comes up, say VMs are optional, and only as a side note.
 5. Every new file needs REUSE coverage (`REUSE.toml`); CI runs `reuse lint` and zizmor. Keep workflow actions pinned to 40-hex SHAs with least-privilege `permissions:`.
 6. Work in a claimed worktree or branch and open a PR; do not push straight to `main`.
+7. Maintain `/unlinked/` (`site/unlinked/index.html`): whenever a page that is not linked from the homepage is added, renamed, or removed under `site/`, update `site/unlinked/index.html` in the same PR so it lists every otherwise-unlinked page. `/unlinked/` itself stays unlinked from the homepage.
 
 ## Planned
 
