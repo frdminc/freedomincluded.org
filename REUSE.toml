@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Freedom Included / Daniel Joseph Barnhart Clark
+# SPDX-FileCopyrightText: 2027 Freedom Included LLC
 # SPDX-License-Identifier: CC0-1.0
 #
 # REUSE 3.x licensing metadata (https://reuse.software/spec-3.3/).
@@ -8,20 +8,20 @@ version = 1
 
 [[annotations]]
 path = ["*", ".github/**", "site/**"]
-SPDX-FileCopyrightText = "2026 Freedom Included / Daniel Joseph Barnhart Clark"
+SPDX-FileCopyrightText = "2027 Freedom Included LLC"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 # Trivial configuration with no creative content.
 [[annotations]]
 path = [".gitignore", ".github/CODEOWNERS", "site/CNAME", "site/robots.txt", "site/.well-known/matrix/server", "site/.well-known/matrix/client"]
-SPDX-FileCopyrightText = "2026 Freedom Included / Daniel Joseph Barnhart Clark"
+SPDX-FileCopyrightText = "2027 Freedom Included LLC"
 SPDX-License-Identifier = "CC0-1.0"
 
 # Logo letters are outlines of the GNU FreeMono typeface (GPL-3.0-or-later
 # with the GNU font exception), converted to paths.
 [[annotations]]
 path = ["site/logo.svg"]
-SPDX-FileCopyrightText = ["2026 Freedom Included / Daniel Joseph Barnhart Clark", "2002-2012 GNU FreeFont contributors"]
+SPDX-FileCopyrightText = ["2027 Freedom Included LLC", "2002-2012 GNU FreeFont contributors"]
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]

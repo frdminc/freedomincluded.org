@@ -1,6 +1,6 @@
 # freedomincluded.org
 
-Source for [freedomincluded.org](https://freedomincluded.org), the Freedom Included website. Its main job is to point to [fiefd.com](https://fiefd.com) ([`frdminc/fiefd`](https://github.com/frdminc/fiefd)); it also carries a short history of Freedom Included.
+Source for [freedomincluded.org](https://freedomincluded.org), the Freedom Included LLC website. Its main job is to point to [fiefd.com](https://fiefd.com) ([`frdminc/fiefd`](https://github.com/frdminc/fiefd)); it also carries a short history of Freedom Included.
 
 - `site/` is plain HTML and CSS with no JavaScript. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) deploys it to GitHub Pages on pushes to `main` that touch `site/**`.
 - DNS for the bare domain and `www` is managed in Cloudflare; the site itself is served by GitHub Pages.

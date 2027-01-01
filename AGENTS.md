@@ -7,7 +7,7 @@ Static website for [freedomincluded.org](https://freedomincluded.org). Its main 
 ## Rules
 
 1. Public only: no secrets, hostnames, private paths, credentials, email addresses that are not yet live, or private screenshots.
-2. Only verified history. Each historical claim on the page needs a public source linked from the page. Do not claim a current legal entity until it has been formed, and keep the corporate form (LLC, B Corp) out of names and headlines. That is why the domain is `.org`: it stays accurate whatever the structure becomes (operator, 2026-12-18).
+2. Only verified history. Each historical claim on the page needs a public source linked from the page. Use **Freedom Included LLC** as the organization's legal name and trade name (operator, 2027-01-01). Preserve historical names and quotations, the logo, and the expansion of fiefd. The domain remains `.org`.
 3. No JavaScript, trackers or third-party embeds. Images live in `site/img/`, optimized and credited.
 4. VMs: never say "no VMs". If it comes up, say VMs are optional, and only as a side note.
 5. Every new file needs REUSE coverage (`REUSE.toml`); CI runs `reuse lint` and zizmor. Keep workflow actions pinned to 40-hex SHAs with least-privilege `permissions:`.
